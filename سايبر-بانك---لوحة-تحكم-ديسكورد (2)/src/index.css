@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Cairo", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-cyber-green: #00ff00;
+  --color-cyber-dark: #0a0a0a;
+  --color-cyber-gray: #1a1a1a;
+}
+
+body {
+  background-color: var(--color-cyber-dark);
+  color: var(--color-cyber-green);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cyber-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-cyber-green);
+  border-radius: 10px;
+}
+
+.cyber-border {
+  border: 1px solid var(--color-cyber-green);
+  box-shadow: 0 0 10px rgba(0, 255, 0, 0.2);
+}
+
+.cyber-glow:hover {
+  box-shadow: 0 0 20px rgba(0, 255, 0, 0.4);
+}
+
+.matrix-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  opacity: 0.05;
+  pointer-events: none;
+}
